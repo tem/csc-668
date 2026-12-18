@@ -29,4 +29,4 @@ With `uv`: `uv pip install ipython numpy Pillow scipy scikit-image torch`
 
 ## Usage
 
-Simply run `main.py`. Configure the arguments passed to `run_population_neuroevolution_n_times` to your liking.
+Simply run `main.py`. Configure the arguments passed to `run_population_neuroevolution_n_times` inside of `main` to your liking.
